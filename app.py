@@ -19,7 +19,7 @@ st.set_page_config(
 col1, col2, col3 = st.columns([1, 4, 1])
 
 with col1:
-    st.image("image.png", width=200)
+    st.image("image1.png", width=200)
 
 with col3:
     st.image("SVECW.jpg", width=200)
